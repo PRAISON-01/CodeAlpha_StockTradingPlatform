@@ -1,8 +1,8 @@
-package com.codealpha.trading.dto;
+package com.codealpha.trading.dto.response;
 
 import java.math.BigDecimal;
 
-public class TradeResult {
+public class TradeResponse {
 
     private String transactionId;
     private String ticker;
@@ -11,10 +11,10 @@ public class TradeResult {
     private BigDecimal totalValue;
     private BigDecimal remainingBalance;
 
-    public TradeResult() {}
+    public TradeResponse() {}
 
-    public TradeResult(String transactionId, String ticker, int quantity,
-                       BigDecimal pricePerShare, BigDecimal totalValue, BigDecimal remainingBalance) {
+    public TradeResponse(String transactionId, String ticker, int quantity,
+                         BigDecimal pricePerShare, BigDecimal totalValue, BigDecimal remainingBalance) {
         this.transactionId = transactionId;
         this.ticker = ticker;
         this.quantity = quantity;

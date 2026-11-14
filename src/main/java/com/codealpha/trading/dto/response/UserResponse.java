@@ -1,16 +1,16 @@
-package com.codealpha.trading.dto;
+package com.codealpha.trading.dto.response;
 
 import java.math.BigDecimal;
 
-public class UserView {
+public class UserResponse {
 
     private String userId;
     private String username;
     private BigDecimal balance;
 
-    public UserView() {}
+    public UserResponse() {}
 
-    public UserView(String userId, String username, BigDecimal balance) {
+    public UserResponse(String userId, String username, BigDecimal balance) {
         this.userId = userId;
         this.username = username;
         this.balance = balance;

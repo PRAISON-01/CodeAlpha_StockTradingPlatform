@@ -1,4 +1,4 @@
-package com.codealpha.trading.dto;
+package com.codealpha.trading.dto.request;
 
 public class LoginRequest {
 

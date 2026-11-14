@@ -1,8 +1,8 @@
-package com.codealpha.trading.dto;
+package com.codealpha.trading.dto.response;
 
 import java.math.BigDecimal;
 
-public class PortfolioEntryView {
+public class PortfolioEntryResponse {
 
     private String ticker;
     private String companyName;
@@ -13,7 +13,7 @@ public class PortfolioEntryView {
     private BigDecimal unrealisedPnL;
     private BigDecimal priceChangePercent;
 
-    public PortfolioEntryView() {}
+    public PortfolioEntryResponse() {}
 
     public String getTicker() { return ticker; }
     public void setTicker(String ticker) { this.ticker = ticker; }
