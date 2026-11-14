@@ -1,0 +1,4 @@
+target/
+data/users.csv
+data/portfolio.csv
+data/transactions.csv
